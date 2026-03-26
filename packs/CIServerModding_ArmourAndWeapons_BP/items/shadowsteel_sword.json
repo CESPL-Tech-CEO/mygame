@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cis:shadowsteel_sword",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "cis_shadowsteel_sword"
+      },
+      "minecraft:hand_equipped": true,
+      "minecraft:damage": {
+        "value": 11
+      },
+      "minecraft:durability": {
+        "max_durability": 1250
+      },
+      "minecraft:enchantable": {
+        "slot": "sword",
+        "value": 10
+      }
+    }
+  }
+}

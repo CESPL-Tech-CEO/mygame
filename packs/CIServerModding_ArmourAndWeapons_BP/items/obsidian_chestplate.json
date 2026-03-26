@@ -1,0 +1,27 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cis:obsidian_chestplate",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "cis_obsidian_chestplate"
+      },
+      "minecraft:wearable": {
+        "slot": "slot.armor.chest"
+      },
+      "minecraft:armor": {
+        "protection": 9
+      },
+      "minecraft:durability": {
+        "max_durability": 882
+      },
+      "minecraft:enchantable": {
+        "slot": "armor",
+        "value": 10
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cis:amethyst_helmet",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "cis_amethyst_helmet"
+      },
+      "minecraft:wearable": {
+        "slot": "slot.armor.head"
+      },
+      "minecraft:armor": {
+        "protection": 3
+      },
+      "minecraft:durability": {
+        "max_durability": 630
+      },
+      "minecraft:enchantable": {
+        "slot": "armor",
+        "value": 10
+      }
+    }
+  }
+}

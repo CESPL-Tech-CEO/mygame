@@ -1,0 +1,45 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cis:ruby_hoe",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "cis_ruby_hoe"
+      },
+      "minecraft:hand_equipped": true,
+      "minecraft:damage": {
+        "value": 6
+      },
+      "minecraft:durability": {
+        "max_durability": 820
+      },
+      "minecraft:digger": {
+        "destroy_speeds": [
+          {
+            "block": "minecraft:leaves",
+            "speed": 4
+          },
+          {
+            "block": "minecraft:hay_block",
+            "speed": 4
+          },
+          {
+            "block": "minecraft:nether_wart_block",
+            "speed": 4
+          },
+          {
+            "block": "minecraft:warped_wart_block",
+            "speed": 4
+          }
+        ]
+      },
+      "minecraft:enchantable": {
+        "slot": "hoe",
+        "value": 10
+      }
+    }
+  }
+}

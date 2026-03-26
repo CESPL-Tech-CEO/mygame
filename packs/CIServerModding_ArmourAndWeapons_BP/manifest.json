@@ -1,0 +1,45 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "CIServerModding Armour & Weapons (BP)",
+    "description": "Massive armour and weapons expansion by CIServerModding.",
+    "uuid": "c1a18910-4e69-4be3-a45a-dc841f0cde8c",
+    "version": [
+      0,
+      0,
+      1
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      80
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "f8ebeba9-e3f1-42da-ba4e-55ed153277df",
+      "version": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "fe5c0133-eb0d-433a-a075-62e435a5c1cd",
+      "version": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "CIServerModding"
+    ],
+    "license": "Apache-2.0"
+  }
+}

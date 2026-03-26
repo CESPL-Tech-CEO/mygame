@@ -1,0 +1,27 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cis:steel_chestplate",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "cis_steel_chestplate"
+      },
+      "minecraft:wearable": {
+        "slot": "slot.armor.chest"
+      },
+      "minecraft:armor": {
+        "protection": 7
+      },
+      "minecraft:durability": {
+        "max_durability": 612
+      },
+      "minecraft:enchantable": {
+        "slot": "armor",
+        "value": 10
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cis:shadowsteel_ingot",
+      "category": "Items"
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "cis_shadowsteel_ingot"
+      },
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

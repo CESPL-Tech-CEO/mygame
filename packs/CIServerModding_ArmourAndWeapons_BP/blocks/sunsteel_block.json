@@ -1,0 +1,22 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:block": {
+    "description": {
+      "identifier": "cis:sunsteel_block"
+    },
+    "components": {
+      "minecraft:creative_category": {
+        "category": "construction"
+      },
+      "minecraft:destroy_time": 5,
+      "minecraft:explosion_resistance": 7,
+      "minecraft:loot": "loot_tables/blocks/sunsteel_block.json",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "cis_sunsteel_block",
+          "render_method": "opaque"
+        }
+      }
+    }
+  }
+}

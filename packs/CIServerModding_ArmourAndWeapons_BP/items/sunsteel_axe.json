@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cis:sunsteel_axe",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "cis_sunsteel_axe"
+      },
+      "minecraft:hand_equipped": true,
+      "minecraft:damage": {
+        "value": 11
+      },
+      "minecraft:durability": {
+        "max_durability": 900
+      },
+      "minecraft:enchantable": {
+        "slot": "axe",
+        "value": 10
+      }
+    }
+  }
+}

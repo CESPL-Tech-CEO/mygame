@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cis:sapphire_axe",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "cis_sapphire_axe"
+      },
+      "minecraft:hand_equipped": true,
+      "minecraft:damage": {
+        "value": 11
+      },
+      "minecraft:durability": {
+        "max_durability": 820
+      },
+      "minecraft:enchantable": {
+        "slot": "axe",
+        "value": 10
+      }
+    }
+  }
+}

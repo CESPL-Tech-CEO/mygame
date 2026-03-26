@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "cis:recipe/mythril_chestplate"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "M.M",
+      "MMM",
+      "MMM"
+    ],
+    "key": {
+      "M": {
+        "item": "cis:mythril_ingot"
+      }
+    },
+    "result": {
+      "item": "cis:mythril_chestplate",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "mygame",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bedrock:generate": "node tools/bedrock/generate.mjs",
+    "bedrock:dist": "node tools/bedrock/generate.mjs --dist",
+    "bedrock:validate": "node tools/bedrock/validate-json.mjs"
+  }
+}
+

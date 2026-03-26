@@ -1,0 +1,27 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cis:sunsteel_leggings",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "cis_sunsteel_leggings"
+      },
+      "minecraft:wearable": {
+        "slot": "slot.armor.legs"
+      },
+      "minecraft:armor": {
+        "protection": 7
+      },
+      "minecraft:durability": {
+        "max_durability": 810
+      },
+      "minecraft:enchantable": {
+        "slot": "armor",
+        "value": 10
+      }
+    }
+  }
+}

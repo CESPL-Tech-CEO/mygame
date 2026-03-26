@@ -1,0 +1,18 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "cis:feature/mythril_ore"
+    },
+    "count": 3,
+    "replace_rules": [
+      {
+        "places_block": "cis:mythril_ore",
+        "may_replace": [
+          "minecraft:deepslate"
+        ]
+      }
+    ],
+    "size": 4
+  }
+}

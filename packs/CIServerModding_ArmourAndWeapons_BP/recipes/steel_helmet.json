@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "cis:recipe/steel_helmet"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "MMM",
+      "M.M",
+      "..."
+    ],
+    "key": {
+      "M": {
+        "item": "cis:steel_ingot"
+      }
+    },
+    "result": {
+      "item": "cis:steel_helmet",
+      "count": 1
+    }
+  }
+}

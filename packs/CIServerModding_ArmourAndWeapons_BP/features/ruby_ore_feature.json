@@ -1,0 +1,19 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "cis:feature/ruby_ore"
+    },
+    "count": 4,
+    "replace_rules": [
+      {
+        "places_block": "cis:ruby_ore",
+        "may_replace": [
+          "minecraft:stone",
+          "minecraft:deepslate"
+        ]
+      }
+    ],
+    "size": 5
+  }
+}

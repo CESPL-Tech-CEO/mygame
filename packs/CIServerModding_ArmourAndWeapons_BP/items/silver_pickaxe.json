@@ -1,0 +1,49 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cis:silver_pickaxe",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "cis_silver_pickaxe"
+      },
+      "minecraft:hand_equipped": true,
+      "minecraft:damage": {
+        "value": 4
+      },
+      "minecraft:durability": {
+        "max_durability": 540
+      },
+      "minecraft:digger": {
+        "destroy_speeds": [
+          {
+            "block": "minecraft:stone",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:deepslate",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:netherrack",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:end_stone",
+            "speed": 6
+          },
+          {
+            "block": "cis:silver_ore",
+            "speed": 8
+          }
+        ]
+      },
+      "minecraft:enchantable": {
+        "slot": "pickaxe",
+        "value": 10
+      }
+    }
+  }
+}

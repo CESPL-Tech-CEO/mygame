@@ -1,0 +1,19 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "cis:feature/steel_ore"
+    },
+    "count": 10,
+    "replace_rules": [
+      {
+        "places_block": "cis:steel_ore",
+        "may_replace": [
+          "minecraft:stone",
+          "minecraft:deepslate"
+        ]
+      }
+    ],
+    "size": 6
+  }
+}

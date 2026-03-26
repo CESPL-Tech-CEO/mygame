@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "cis:recipe/silver_helmet"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "MMM",
+      "M.M",
+      "..."
+    ],
+    "key": {
+      "M": {
+        "item": "cis:silver_ingot"
+      }
+    },
+    "result": {
+      "item": "cis:silver_helmet",
+      "count": 1
+    }
+  }
+}

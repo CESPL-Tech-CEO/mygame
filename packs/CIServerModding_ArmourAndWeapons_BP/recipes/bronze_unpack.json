@@ -1,0 +1,20 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "cis:recipe/bronze_unpack"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "cis:bronze_block"
+      }
+    ],
+    "result": {
+      "item": "cis:bronze_ingot",
+      "count": 9
+    }
+  }
+}

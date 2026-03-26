@@ -1,0 +1,22 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:block": {
+    "description": {
+      "identifier": "cis:ruby_ore"
+    },
+    "components": {
+      "minecraft:creative_category": {
+        "category": "nature"
+      },
+      "minecraft:destroy_time": 3,
+      "minecraft:explosion_resistance": 6,
+      "minecraft:loot": "loot_tables/blocks/ruby_ore.json",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "cis_ruby_ore",
+          "render_method": "opaque"
+        }
+      }
+    }
+  }
+}
