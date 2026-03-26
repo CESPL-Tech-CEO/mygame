@@ -1,0 +1,20 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "cis:recipe/sunsteel_unpack"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "cis:sunsteel_block"
+      }
+    ],
+    "result": {
+      "item": "cis:sunsteel_ingot",
+      "count": 9
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cis:sapphire_shovel",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "cis_sapphire_shovel"
+      },
+      "minecraft:hand_equipped": true,
+      "minecraft:damage": {
+        "value": 6
+      },
+      "minecraft:durability": {
+        "max_durability": 820
+      },
+      "minecraft:digger": {
+        "destroy_speeds": [
+          {
+            "block": "minecraft:dirt",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:sand",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:gravel",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:soul_sand",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:snow",
+            "speed": 6
+          }
+        ]
+      },
+      "minecraft:enchantable": {
+        "slot": "shovel",
+        "value": 10
+      }
+    }
+  }
+}

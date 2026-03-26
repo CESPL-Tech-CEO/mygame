@@ -1,0 +1,41 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:feature_rules": {
+    "description": {
+      "identifier": "cis:feature_rule/amethyst_ore",
+      "places_feature": "cis:feature/amethyst_ore"
+    },
+    "conditions": {
+      "placement_pass": "underground_pass",
+      "minecraft:dimension_filter": {
+        "test": "has_dimension",
+        "operator": "==",
+        "value": "minecraft:overworld"
+      }
+    },
+    "distribution": {
+      "iterations": 1,
+      "x": {
+        "distribution": "uniform",
+        "extent": [
+          0,
+          15
+        ]
+      },
+      "y": {
+        "distribution": "uniform",
+        "extent": [
+          -16,
+          32
+        ]
+      },
+      "z": {
+        "distribution": "uniform",
+        "extent": [
+          0,
+          15
+        ]
+      }
+    }
+  }
+}

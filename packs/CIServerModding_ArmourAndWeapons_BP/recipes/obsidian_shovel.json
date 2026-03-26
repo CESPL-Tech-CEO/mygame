@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "cis:recipe/obsidian_shovel"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "M",
+      "S",
+      "S"
+    ],
+    "key": {
+      "M": {
+        "item": "cis:obsidian_shard"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "cis:obsidian_shovel",
+      "count": 1
+    }
+  }
+}

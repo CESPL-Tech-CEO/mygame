@@ -1,0 +1,18 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "cis:feature/shadowsteel_ore"
+    },
+    "count": 2,
+    "replace_rules": [
+      {
+        "places_block": "cis:shadowsteel_ore",
+        "may_replace": [
+          "minecraft:end_stone"
+        ]
+      }
+    ],
+    "size": 4
+  }
+}

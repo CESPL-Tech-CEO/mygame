@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "cis:recipe/amethyst_pickaxe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "MMM",
+      ".S.",
+      ".S."
+    ],
+    "key": {
+      "M": {
+        "item": "cis:amethyst_gem"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "cis:amethyst_pickaxe",
+      "count": 1
+    }
+  }
+}

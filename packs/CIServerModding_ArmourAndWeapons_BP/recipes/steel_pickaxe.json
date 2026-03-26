@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "cis:recipe/steel_pickaxe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "MMM",
+      ".S.",
+      ".S."
+    ],
+    "key": {
+      "M": {
+        "item": "cis:steel_ingot"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "cis:steel_pickaxe",
+      "count": 1
+    }
+  }
+}

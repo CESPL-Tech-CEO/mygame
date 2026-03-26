@@ -1,0 +1,66 @@
+{
+  "resource_pack_name": "CIServerModding Armour & Weapons (RP)",
+  "texture_name": "atlas.terrain",
+  "texture_data": {
+    "cis_bronze_ore": {
+      "textures": "textures/blocks/cis_bronze_ore"
+    },
+    "cis_bronze_block": {
+      "textures": "textures/blocks/cis_bronze_block"
+    },
+    "cis_steel_ore": {
+      "textures": "textures/blocks/cis_steel_ore"
+    },
+    "cis_steel_block": {
+      "textures": "textures/blocks/cis_steel_block"
+    },
+    "cis_silver_ore": {
+      "textures": "textures/blocks/cis_silver_ore"
+    },
+    "cis_silver_block": {
+      "textures": "textures/blocks/cis_silver_block"
+    },
+    "cis_ruby_ore": {
+      "textures": "textures/blocks/cis_ruby_ore"
+    },
+    "cis_ruby_block": {
+      "textures": "textures/blocks/cis_ruby_block"
+    },
+    "cis_sapphire_ore": {
+      "textures": "textures/blocks/cis_sapphire_ore"
+    },
+    "cis_sapphire_block": {
+      "textures": "textures/blocks/cis_sapphire_block"
+    },
+    "cis_amethyst_ore": {
+      "textures": "textures/blocks/cis_amethyst_ore"
+    },
+    "cis_amethyst_block": {
+      "textures": "textures/blocks/cis_amethyst_block"
+    },
+    "cis_obsidian_ore": {
+      "textures": "textures/blocks/cis_obsidian_ore"
+    },
+    "cis_obsidian_block": {
+      "textures": "textures/blocks/cis_obsidian_block"
+    },
+    "cis_mythril_ore": {
+      "textures": "textures/blocks/cis_mythril_ore"
+    },
+    "cis_mythril_block": {
+      "textures": "textures/blocks/cis_mythril_block"
+    },
+    "cis_sunsteel_ore": {
+      "textures": "textures/blocks/cis_sunsteel_ore"
+    },
+    "cis_sunsteel_block": {
+      "textures": "textures/blocks/cis_sunsteel_block"
+    },
+    "cis_shadowsteel_ore": {
+      "textures": "textures/blocks/cis_shadowsteel_ore"
+    },
+    "cis_shadowsteel_block": {
+      "textures": "textures/blocks/cis_shadowsteel_block"
+    }
+  }
+}

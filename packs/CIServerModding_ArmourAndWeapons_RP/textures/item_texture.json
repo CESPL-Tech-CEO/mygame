@@ -38,6 +38,15 @@
     "cis_bronze_axe": {
       "textures": "textures/items/cis_bronze_axe"
     },
+    "cis_bronze_pickaxe": {
+      "textures": "textures/items/cis_bronze_pickaxe"
+    },
+    "cis_bronze_shovel": {
+      "textures": "textures/items/cis_bronze_shovel"
+    },
+    "cis_bronze_hoe": {
+      "textures": "textures/items/cis_bronze_hoe"
+    },
     "cis_bronze_helmet": {
       "textures": "textures/items/cis_bronze_helmet"
     },
@@ -55,6 +64,15 @@
     },
     "cis_steel_axe": {
       "textures": "textures/items/cis_steel_axe"
+    },
+    "cis_steel_pickaxe": {
+      "textures": "textures/items/cis_steel_pickaxe"
+    },
+    "cis_steel_shovel": {
+      "textures": "textures/items/cis_steel_shovel"
+    },
+    "cis_steel_hoe": {
+      "textures": "textures/items/cis_steel_hoe"
     },
     "cis_steel_helmet": {
       "textures": "textures/items/cis_steel_helmet"
@@ -74,6 +92,15 @@
     "cis_silver_axe": {
       "textures": "textures/items/cis_silver_axe"
     },
+    "cis_silver_pickaxe": {
+      "textures": "textures/items/cis_silver_pickaxe"
+    },
+    "cis_silver_shovel": {
+      "textures": "textures/items/cis_silver_shovel"
+    },
+    "cis_silver_hoe": {
+      "textures": "textures/items/cis_silver_hoe"
+    },
     "cis_silver_helmet": {
       "textures": "textures/items/cis_silver_helmet"
     },
@@ -91,6 +118,15 @@
     },
     "cis_ruby_axe": {
       "textures": "textures/items/cis_ruby_axe"
+    },
+    "cis_ruby_pickaxe": {
+      "textures": "textures/items/cis_ruby_pickaxe"
+    },
+    "cis_ruby_shovel": {
+      "textures": "textures/items/cis_ruby_shovel"
+    },
+    "cis_ruby_hoe": {
+      "textures": "textures/items/cis_ruby_hoe"
     },
     "cis_ruby_helmet": {
       "textures": "textures/items/cis_ruby_helmet"
@@ -110,6 +146,15 @@
     "cis_sapphire_axe": {
       "textures": "textures/items/cis_sapphire_axe"
     },
+    "cis_sapphire_pickaxe": {
+      "textures": "textures/items/cis_sapphire_pickaxe"
+    },
+    "cis_sapphire_shovel": {
+      "textures": "textures/items/cis_sapphire_shovel"
+    },
+    "cis_sapphire_hoe": {
+      "textures": "textures/items/cis_sapphire_hoe"
+    },
     "cis_sapphire_helmet": {
       "textures": "textures/items/cis_sapphire_helmet"
     },
@@ -127,6 +172,15 @@
     },
     "cis_amethyst_axe": {
       "textures": "textures/items/cis_amethyst_axe"
+    },
+    "cis_amethyst_pickaxe": {
+      "textures": "textures/items/cis_amethyst_pickaxe"
+    },
+    "cis_amethyst_shovel": {
+      "textures": "textures/items/cis_amethyst_shovel"
+    },
+    "cis_amethyst_hoe": {
+      "textures": "textures/items/cis_amethyst_hoe"
     },
     "cis_amethyst_helmet": {
       "textures": "textures/items/cis_amethyst_helmet"
@@ -146,6 +200,15 @@
     "cis_obsidian_axe": {
       "textures": "textures/items/cis_obsidian_axe"
     },
+    "cis_obsidian_pickaxe": {
+      "textures": "textures/items/cis_obsidian_pickaxe"
+    },
+    "cis_obsidian_shovel": {
+      "textures": "textures/items/cis_obsidian_shovel"
+    },
+    "cis_obsidian_hoe": {
+      "textures": "textures/items/cis_obsidian_hoe"
+    },
     "cis_obsidian_helmet": {
       "textures": "textures/items/cis_obsidian_helmet"
     },
@@ -163,6 +226,15 @@
     },
     "cis_mythril_axe": {
       "textures": "textures/items/cis_mythril_axe"
+    },
+    "cis_mythril_pickaxe": {
+      "textures": "textures/items/cis_mythril_pickaxe"
+    },
+    "cis_mythril_shovel": {
+      "textures": "textures/items/cis_mythril_shovel"
+    },
+    "cis_mythril_hoe": {
+      "textures": "textures/items/cis_mythril_hoe"
     },
     "cis_mythril_helmet": {
       "textures": "textures/items/cis_mythril_helmet"
@@ -182,6 +254,15 @@
     "cis_sunsteel_axe": {
       "textures": "textures/items/cis_sunsteel_axe"
     },
+    "cis_sunsteel_pickaxe": {
+      "textures": "textures/items/cis_sunsteel_pickaxe"
+    },
+    "cis_sunsteel_shovel": {
+      "textures": "textures/items/cis_sunsteel_shovel"
+    },
+    "cis_sunsteel_hoe": {
+      "textures": "textures/items/cis_sunsteel_hoe"
+    },
     "cis_sunsteel_helmet": {
       "textures": "textures/items/cis_sunsteel_helmet"
     },
@@ -199,6 +280,15 @@
     },
     "cis_shadowsteel_axe": {
       "textures": "textures/items/cis_shadowsteel_axe"
+    },
+    "cis_shadowsteel_pickaxe": {
+      "textures": "textures/items/cis_shadowsteel_pickaxe"
+    },
+    "cis_shadowsteel_shovel": {
+      "textures": "textures/items/cis_shadowsteel_shovel"
+    },
+    "cis_shadowsteel_hoe": {
+      "textures": "textures/items/cis_shadowsteel_hoe"
     },
     "cis_shadowsteel_helmet": {
       "textures": "textures/items/cis_shadowsteel_helmet"

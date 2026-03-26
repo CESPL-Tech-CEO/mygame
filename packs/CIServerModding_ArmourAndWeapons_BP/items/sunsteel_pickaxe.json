@@ -1,0 +1,49 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cis:sunsteel_pickaxe",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "cis_sunsteel_pickaxe"
+      },
+      "minecraft:hand_equipped": true,
+      "minecraft:damage": {
+        "value": 6
+      },
+      "minecraft:durability": {
+        "max_durability": 900
+      },
+      "minecraft:digger": {
+        "destroy_speeds": [
+          {
+            "block": "minecraft:stone",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:deepslate",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:netherrack",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:end_stone",
+            "speed": 6
+          },
+          {
+            "block": "cis:sunsteel_ore",
+            "speed": 8
+          }
+        ]
+      },
+      "minecraft:enchantable": {
+        "slot": "pickaxe",
+        "value": 10
+      }
+    }
+  }
+}

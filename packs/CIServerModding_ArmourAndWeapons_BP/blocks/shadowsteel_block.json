@@ -1,0 +1,22 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:block": {
+    "description": {
+      "identifier": "cis:shadowsteel_block"
+    },
+    "components": {
+      "minecraft:creative_category": {
+        "category": "construction"
+      },
+      "minecraft:destroy_time": 5,
+      "minecraft:explosion_resistance": 7,
+      "minecraft:loot": "loot_tables/blocks/shadowsteel_block.json",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "cis_shadowsteel_block",
+          "render_method": "opaque"
+        }
+      }
+    }
+  }
+}

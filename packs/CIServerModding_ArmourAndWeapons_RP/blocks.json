@@ -1,0 +1,87 @@
+{
+  "format_version": [
+    1,
+    1,
+    0
+  ],
+  "cis:bronze_ore": {
+    "textures": "cis_bronze_ore",
+    "sound": "stone"
+  },
+  "cis:bronze_block": {
+    "textures": "cis_bronze_block",
+    "sound": "metal"
+  },
+  "cis:steel_ore": {
+    "textures": "cis_steel_ore",
+    "sound": "stone"
+  },
+  "cis:steel_block": {
+    "textures": "cis_steel_block",
+    "sound": "metal"
+  },
+  "cis:silver_ore": {
+    "textures": "cis_silver_ore",
+    "sound": "stone"
+  },
+  "cis:silver_block": {
+    "textures": "cis_silver_block",
+    "sound": "metal"
+  },
+  "cis:ruby_ore": {
+    "textures": "cis_ruby_ore",
+    "sound": "stone"
+  },
+  "cis:ruby_block": {
+    "textures": "cis_ruby_block",
+    "sound": "metal"
+  },
+  "cis:sapphire_ore": {
+    "textures": "cis_sapphire_ore",
+    "sound": "stone"
+  },
+  "cis:sapphire_block": {
+    "textures": "cis_sapphire_block",
+    "sound": "metal"
+  },
+  "cis:amethyst_ore": {
+    "textures": "cis_amethyst_ore",
+    "sound": "stone"
+  },
+  "cis:amethyst_block": {
+    "textures": "cis_amethyst_block",
+    "sound": "metal"
+  },
+  "cis:obsidian_ore": {
+    "textures": "cis_obsidian_ore",
+    "sound": "stone"
+  },
+  "cis:obsidian_block": {
+    "textures": "cis_obsidian_block",
+    "sound": "metal"
+  },
+  "cis:mythril_ore": {
+    "textures": "cis_mythril_ore",
+    "sound": "stone"
+  },
+  "cis:mythril_block": {
+    "textures": "cis_mythril_block",
+    "sound": "metal"
+  },
+  "cis:sunsteel_ore": {
+    "textures": "cis_sunsteel_ore",
+    "sound": "stone"
+  },
+  "cis:sunsteel_block": {
+    "textures": "cis_sunsteel_block",
+    "sound": "metal"
+  },
+  "cis:shadowsteel_ore": {
+    "textures": "cis_shadowsteel_ore",
+    "sound": "stone"
+  },
+  "cis:shadowsteel_block": {
+    "textures": "cis_shadowsteel_block",
+    "sound": "metal"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cis:mythril_hoe",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "cis_mythril_hoe"
+      },
+      "minecraft:hand_equipped": true,
+      "minecraft:damage": {
+        "value": 7
+      },
+      "minecraft:durability": {
+        "max_durability": 1100
+      },
+      "minecraft:digger": {
+        "destroy_speeds": [
+          {
+            "block": "minecraft:leaves",
+            "speed": 4
+          },
+          {
+            "block": "minecraft:hay_block",
+            "speed": 4
+          },
+          {
+            "block": "minecraft:nether_wart_block",
+            "speed": 4
+          },
+          {
+            "block": "minecraft:warped_wart_block",
+            "speed": 4
+          }
+        ]
+      },
+      "minecraft:enchantable": {
+        "slot": "hoe",
+        "value": 10
+      }
+    }
+  }
+}

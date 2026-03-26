@@ -71,7 +71,9 @@ export function drawTextCI(canvas, scale, fg, bg) {
   const ox = Math.floor((canvas.width - (5 + 1 + 3) * scale) / 2);
   const oy = Math.floor((canvas.height - 5 * scale) / 2);
 
-  fillRect(canvas, 0, 0, canvas.width, canvas.height, bg);
+  if (bg) {
+    fillRect(canvas, 0, 0, canvas.width, canvas.height, bg);
+  }
 
   const drawGlyph = (glyph, gx, gy) => {
     for (let y = 0; y < glyph.length; y++) {
