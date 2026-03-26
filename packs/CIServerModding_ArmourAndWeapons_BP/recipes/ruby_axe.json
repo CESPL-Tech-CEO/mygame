@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "cis:recipe/ruby_axe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "MM",
+      "MS",
+      ".S"
+    ],
+    "key": {
+      "M": {
+        "item": "cis:ruby_gem"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "cis:ruby_axe",
+      "count": 1
+    }
+  }
+}

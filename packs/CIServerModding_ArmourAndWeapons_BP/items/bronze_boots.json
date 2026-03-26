@@ -1,0 +1,27 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cis:bronze_boots",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "cis_bronze_boots"
+      },
+      "minecraft:wearable": {
+        "slot": "slot.armor.feet"
+      },
+      "minecraft:armor": {
+        "protection": 2
+      },
+      "minecraft:durability": {
+        "max_durability": 378
+      },
+      "minecraft:enchantable": {
+        "slot": "armor",
+        "value": 10
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cis:obsidian_axe",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "cis_obsidian_axe"
+      },
+      "minecraft:hand_equipped": true,
+      "minecraft:damage": {
+        "value": 12
+      },
+      "minecraft:durability": {
+        "max_durability": 980
+      },
+      "minecraft:enchantable": {
+        "slot": "axe",
+        "value": 10
+      }
+    }
+  }
+}

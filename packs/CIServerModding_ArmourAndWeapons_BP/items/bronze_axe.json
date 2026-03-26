@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cis:bronze_axe",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "cis_bronze_axe"
+      },
+      "minecraft:hand_equipped": true,
+      "minecraft:damage": {
+        "value": 9
+      },
+      "minecraft:durability": {
+        "max_durability": 420
+      },
+      "minecraft:enchantable": {
+        "slot": "axe",
+        "value": 10
+      }
+    }
+  }
+}

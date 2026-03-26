@@ -1,0 +1,27 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cis:steel_leggings",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "cis_steel_leggings"
+      },
+      "minecraft:wearable": {
+        "slot": "slot.armor.legs"
+      },
+      "minecraft:armor": {
+        "protection": 6
+      },
+      "minecraft:durability": {
+        "max_durability": 612
+      },
+      "minecraft:enchantable": {
+        "slot": "armor",
+        "value": 10
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cis:mythril_leggings",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "cis_mythril_leggings"
+      },
+      "minecraft:wearable": {
+        "slot": "slot.armor.legs"
+      },
+      "minecraft:armor": {
+        "protection": 8
+      },
+      "minecraft:durability": {
+        "max_durability": 990
+      },
+      "minecraft:enchantable": {
+        "slot": "armor",
+        "value": 10
+      }
+    }
+  }
+}

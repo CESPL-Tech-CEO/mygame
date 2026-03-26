@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "cis:recipe/sapphire_boots"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "...",
+      "M.M",
+      "M.M"
+    ],
+    "key": {
+      "M": {
+        "item": "cis:sapphire_gem"
+      }
+    },
+    "result": {
+      "item": "cis:sapphire_boots",
+      "count": 1
+    }
+  }
+}

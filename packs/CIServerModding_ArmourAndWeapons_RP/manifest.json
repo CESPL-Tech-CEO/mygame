@@ -1,0 +1,45 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "CIServerModding Armour & Weapons (RP)",
+    "description": "Resources for CIServerModding Armour & Weapons by CIServerModding.",
+    "uuid": "fe5c0133-eb0d-433a-a075-62e435a5c1cd",
+    "version": [
+      0,
+      0,
+      1
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      80
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "1fd0aa6b-893a-4179-8dde-08840840f105",
+      "version": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "c1a18910-4e69-4be3-a45a-dc841f0cde8c",
+      "version": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "CIServerModding"
+    ],
+    "license": "Apache-2.0"
+  }
+}
